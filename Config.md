@@ -6,8 +6,9 @@ _This page only relates to the config after 1.2.0, any config prior to that is u
 
 ## Storage Options `storage`
 In this section it contains all the details about the way it stores the nicknames and adds support for bungee cord
-* type - `json` | `mysql` | `mariabd` Default: `json` - Use to define which way it stores peoples nicknames and reads from them
-* autosave_data - `true` | `false` - when using json storage this will update the json file on a regular bases to keep the file up-to-date
+* type - `file` | `mysql` | `mariabd` default: `file` - Use to define which way it stores peoples nicknames and reads from them
+* autosave_data - `true` | `false` default: `true` - when using json storage this will update the json file on a regular bases to keep the file up-to-date
+* save_usernames - `true` | `false` default: `false` - If true the plugin will save all known names using the storage type provided. When false and `nickname_settings.check_if_user` is true it will search the local servers player data file todo the checks.
 ### database
 This section contains details about connection to the database for mysql and mariabd
 * host - host for the database
