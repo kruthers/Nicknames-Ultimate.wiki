@@ -33,8 +33,8 @@ Contains all rules and settings for nicknames and how they look
 This handles the manipulation for the players nametag
 * set_player_list - `true` | `false` default: `true`- If true it will set the plugin handle their tab display name
 * player_list_format - default: `{display_name}` - If `set_player_list` is true this will handle the format of player names in tab
-* ~~set_nametag - `true` | `false` default: `true`- If true it will set the plugin handle their name tab above there name
-* nametag_format - default: `{display_name}` - If `set_nametag` is true this will specify the format used for their nametag~~ Option will be added in a future update
+* ~~set_nametag - `true` | `false` default: `true`- If true it will set the plugin handle their name tab above there name~~
+* ~~nametag_format - default: `{display_name}` - If `set_nametag` is true this will specify the format used for their nametag~~ Option will be added in a future update
 
 ## Messages `messages`
 This section handles most of the messages the plugin gives
